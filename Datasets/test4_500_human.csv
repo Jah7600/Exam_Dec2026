@@ -1,0 +1,501 @@
+id,field,sent_index,sentence,manual_role
+2108.10018,Quantitative Biology,6,"Thus, our work provides a reliable method for quantifying novel variants' transmissibility under subsampling (as newly-reported Delta, B.1.617.2) and highlights the importance of continuous genomic surveillance.",result
+1811.08718,Quantitative Biology,1,"It, however, seemingly contradicts the evolutionary theory, since cooperators are exploited by free-riders and thus are disfavored by natural selection.",background
+cs/0311027,Computer Science,1,"We show that a notion of generalized expected utility proposed in Part I of this paper is a universal decision rule, in the sense that it can represent essentially all other decision rules.",result
+astro-ph/9308007,Physics,3,"We reject the hypothesis put forward by Quashnock and Lamb that burst sources are repeaters, since it is obvious that this hypothesis does not predict an excess of antipodal coincidences.",result
+1912.03582,Computer Science,0,We consider the problem of detecting anomalies in a large dataset.,method
+math/0610459,Mathematics,0,"We show that the total variation mixing time of the simple random walk on the giant component of supercritical Erdos-Renyi graphs is log^2 n. This statement was only recently proved, independently, by Fountoulakis and Reed.",result
+1903.10310,Quantitative Biology,3,"In this article, we detail the antagonistic philosophies behind two quantitative approaches: certifying robust effects in understandable variables, and evaluating how accurately a built model can forecast future outcomes.",method
+1812.06749,Statistics,4,In this paper we extend existing efforts on EV for accident probability estimation for two dependent surrogate measures.,method
+1808.05239,Mathematics,1,"In particular, we use predictive control to design optimal protective resource distribution strategies which balance the need to eliminate the epidemic quickly against the need to limit the rate at which protective resources are used.",method
+2102.11161,Mathematics,0,In the Celis-Dennis-Tapia (CDT) problem a quadratic function is minimized over a region defined by two strictly convex quadratic constraints.,background
+2401.05762,Mathematics,2,"Our proof uses arithmetic equidistribution for adelic line bundles over quasiprojective varieties, the theory of laminar currents and quasi-Fuchsian representation theory.",method
+cs/9907015,Computer Science,3,We then give the first known polynomial-time approximation algorithm that has a provably small error for arbitrary MATH .,result
+1108.5598,Mathematics,1,We classify those pairs MATH for which all homogeneous components of the super symmetric algebra of MATH decompose multiplicity-free.,result
+hep-th/9608185,Physics,0,We review a progress in our understanding of the moduli space for an arbitrary number of BPS monopoles in a gauge theory with a group MATH of rank MATH that is maximally broken to MATH .,method
+2404.19324,Quantitative Finance,3,The most important thing in this process is to produce accurate forecasts suitable for real-life applications.,background
+2404.15289,Electrical Engineering and Systems Science,4,"In the realm of large-scale language models (LLMs), the Retentive Network (Retnet) infrastructure, prevalent for some models, demonstrates robust feature extraction and global modeling capabilities.",background
+cs/0407042,Computer Science,0,"Solution techniques for Constraint Satisfaction and Optimisation Problems often make use of backtrack search methods, exploiting variable and value ordering heuristics.",background
+2406.16910,Electrical Engineering and Systems Science,1,"To cope with the issues of signal-to-noise ratio and nonstationarity, this paper introduces a MUltimodal Similarity-keeping contrastivE learning (MUSE) framework for zero-shot EEG-based image classification.",method
+1310.4539,Quantitative Finance,3,The model can thus be seen as a Double Chain Markov Model.,result
+q-bio/0611038,Quantitative Biology,4,"This allows us to devise an algorithm to reconstruct the topology of oscillating negative feedback loops from their time series; this method applies even when some variables are missing from the data set, or if the time series shows transients, like damped oscillations.",result
+0704.1575,Mathematics,1,"As a consequence, in general it is not possible to simulate a non-Gaussian invariant random field through its Fourier expansion using independent coefficients.",result
+math/9707201,Mathematics,1,"""Homogeneous"" means that every finite partial map (points to points, sets to sets) that is compatible with the family is induced by a permutation of omega.",background
+math/0310238,Mathematics,2,The particular case of Gegenbauer polynomials is analyzed in detail.,method
+1210.3408,Mathematics,4,"This work is a generalization of recent results obtained for the Heisenberg group by Currey, and Mayeli in \cite{Currey}.",result
+math/0011013,Mathematics,4,The matrices MATH and MATH are interpreted as monodromy operators of regular linear systems and as matrices-residua of fuchsian ones on Riemann's sphere.,uncertain
+1705.10913,Quantitative Biology,1,"This involves, on the theory side, analyzing the dynamical systems arising from such networks.",method
+2006.08414,Physics,6,We present CIAO performance data obtained in the first 3 years of operation as a function of weather conditions.,method
+1607.06658,Computer Science,6,Our approach is to be further investigated in the application context of cloud federations.,uncertain
+cs/0203021,Computer Science,4,"The system captures these aspects by computing and applying three distinct functions: rules, fuzzy concepts, and learning.",method
+2206.12786,Statistics,4,"Thus we develop a new statistical approach to recalibrate NPSSs, correctly adjusting for multiple hypothesis testing and taking the underlying graph structure into account.",method
+1703.06379,Statistics,5,"The proposed method is further illustrated by comprehensive simulation studies and real data analyses, for both low and high dimensional settings.",method
+hep-th/9804127,Physics,0,It is shown that Zaslavskii's misunderstanding of our published proof of the irrelevance of all extremal black hole configurations (whether with equal charge and mass or not) rests on his refusal to see the essential difference between the correct inequality governing extremal and non-extremal actions and his incorrect version.,result
+astro-ph/0301602,Physics,0,We present the results of a spectral analysis of a large sample of subdwarf B stars selected from follow-up observations of candidates from the Hamburg Quasar Survey.,method
+dg-ga/9511017,Mathematics,1,The problems of computing pinching constants and existence of other totally geodesical embeddings are discussed.,method
+1306.4060,Mathematics,3,A proof of approximate log-concavity of certain Littlewood-Richardson coefficients.,result
+1103.5703,Quantitative Finance,1,The appearance of this statistical equilibrium for this type of gas-like models is explained in a rigorous analytical way.,result
+0808.1318,Mathematics,5,It is proved that R is birational to a tower of locally trivial projective bundles ending onto M. The rationality of R then follows from Dolgachev's theorem that M is rational.,result
+1112.3110,Computer Science,2,"Issues and limitations of image processing on mobile devices are discussed, and the performance of graphical processing units on a range of devices measured through a programmable shader implementation of Canny edge detection.",method
+1604.02455,Physics,5,"About MATH ms following merger, the region above the black hole poles becomes strongly magnetized, and a collimated, mildly relativistic outflow --- an incipient jet --- is launched.",result
+1503.02375,Mathematics,2,Bellman's principle is formulated and proved.,result
+2312.04848,Physics,1,Exact solutions for these equations are obtained using the Lambert MATH function alongside an appropriately chosen initial function.,result
+1410.1115,Quantitative Biology,6,"Because transfer is pulse-based, information may be dynamically routed through a neural circuit.",uncertain
+1202.3852,Physics,4,"By comparison with the observed distribution of light we infer that there is a substantial amount of external shear with mean value MATH , arising most likely from the environment of the SL2S lenses.",result
+1506.06895,Physics,1,"We find that the non-Abelian interactions between the gauge bosons quickly extend the momentum distribution towards high values, efficiently destroying the condensate after the onset of backreaction.",result
+1003.4764,Computer Science,8,"In order to improve the performance when the training data is limited, we also consider using exponentially weighted data from previous blocks.",method
+2303.08097,Quantitative Biology,2,"Even though those aforementioned hypotheses make the model system simple, most of prior papers attempted to numerically find the optimal therapeutic scheduling that minimizes total tumor size, and there is no rigorous proof of the limiting behaviors of total tumor size to my knowledge.",background
+2405.08116,Physics,6,"Should one or two of these outliers represent a real exosatellite transit, it would imply an occurrence rate of MATH short-period terrestrial exosatellites per system, consistent with the known occurrences rates for both solar system moons and mid M-dwarf exoplanets.",result
+1810.02622,Economics,1,"Researcher's attention is oriented to survey important characteristics of the strategic moves, undertaken by leading companies in Bulgaria.",method
+2001.03401,Economics,10,"In addition, it is very much cheaper.",result
+2005.12632,Computer Science,5,We then show how this challenge may be eased by relying on different forms of prior knowledge that may be provided to the agent.,uncertain
+cs/0507060,Computer Science,1,We map the problem onto a one-dimensional Ising model in a large field of random signs and calculate the expansion coefficients up to second order in epsilon.,method
+1604.04505,Statistics,6,The goal of this short note is to offer one possible theoretical explanation for this empirical fact.,method
+1504.03508,Economics,4,On the regional level we find that to some extent the region-specific price volatility and supply risk can be understood by centrality measures that capture systemic trade-risk.,result
+math/9502232,Mathematics,1,"Specifically, we show that if V models ZFC + GCH is a given model (which in interesting cases contains instances of supercompactness), then there is some cardinal and cofinality preserving generic extension V[G] models ZFC + GCH in which, (a) (preservation) for kappa <= lambda regular, if V models ``kappa is lambda supercompact'', then V[G] models ``kappa is lambda supercompact'' and so that, (b) (equivalence) for kappa <= lambda regular, V[G] models ``kappa is lambda strongly compact'' iff V[G] models ``kappa is lambda supercompact'', except possibly if kappa is a measurable limit of cardinals which are lambda supercompact.",result
+2407.18032,Physics,3,"Our findings, thus, provide microscopic insights into cage evolution and dynamics for colloidal fluids in q2D, with direct potential implications for the flow of complex fluids, structural relaxation in dense suspensions, and collective motion in active matter in confined geometries.",result
+0806.4834,Quantitative Finance,0,Continuous-time mean-variance portfolio selection model with nonlinear wealth equations and bankruptcy prohibition is investigated by the dual method.,method
+2403.15862,Statistics,3,"Our approach exhibits superior adaptability compared to other models which have previously been proposed in the literature, enabling a deeper understanding of the dependence structure among the considered variables.",result
+1710.09020,Statistics,0,"In this work, we focus on a variant of the generalized linear model (GLM) called corrupted GLM (CGLM) with heavy-tailed features and responses.",method
+q-bio/0411028,Quantitative Biology,3,"We convert the regression task of predicting real-valued gene expression measurement to a classification task of predicting +1 and -1 labels, corresponding to up- and down-regulation beyond the levels of biological and measurement noise in microarray measurements.",method
+1910.11228,Physics,8,We find a selection rule that allows or prevents the coupling of centered electric(magnetic) multipolar emissions onto the waveguide modes.,result
+1008.5070,Statistics,0,"Functional brain connectivity, as revealed through distant correlations in the signals measured by functional Magnetic Resonance Imaging (fMRI), is a promising source of biomarkers of brain pathologies.",background
+physics/0405053,Physics,2,Sample laboratory projects are also proposed to help the students to understand the physical principles of fiber optics.,method
+0708.0054,Physics,2,In the present work we show that these algorithms can be used coupled to tight-binding hamiltonians to design conducting polymers with pre-specified properties.,result
+math/0506043,Mathematics,0,The category of admissible (in the appropriately modified sense of representation theory of totally disconnected groups) semi-linear representations of the automorphism group of an algebraically closed extension of infinite transcendence degree of the field of algebraic complex numbers is described.,result
+1108.3931,Statistics,0,This comment emphasizes the importance of model checking and model fitting when making inferences about finite population quantities.,background
+1304.4009,Physics,0,One of the major theoretical riddles in shear banding instabilities is the angle that the shear band chooses spontaneously with respect to the principal stress axis.,background
+quant-ph/9612043,Physics,0,We investigate the question of whether or not there exists a noncommutative/ quantum extension of a recent (commutative probabilistic) result of Clarke and Barron.,method
+2407.16179,Mathematics,5,"In this case, the limit equation is the famous Lane-Emden-Fowler equation.",uncertain
+2201.05847,Physics,6,"The same analysis and investigation can also be extended to many other layered materials, including the transitional metal dichalcogenides (TMD), blue phosphorene, and tellurium.",result
+2103.13801,Economics,0,This study analyses the actual effect of a representative low-emission zone (LEZ) in terms of shifting vehicle registrations towards alternative fuel technologies and its effectiveness for reducing vehicle fleet CO2 emissions.,method
+1411.3233,Mathematics,0,Let W be a Coxeter group.,method
+1307.1394,Computer Science,3,Major side effects for the drug are detected and better performance is achieved compared to other computerized methods.,result
+1807.08884,Mathematics,1,"In the process, we also determine the multipliers of Heisenberg superalgebras.",result
+cs/0403024,Computer Science,2,They rely on Newman's Lemma established in 1942 and related results on the abstract reduction systems.,background
+1408.6212,Mathematics,2,We conjecture that any complete ring is weakly F-split.,result
+2401.02564,Quantitative Biology,3,"To achieve this goal, we leveraged temporally resolved, spatial point processes by including Ripley's K-function in conjunction with the cell's state in each stage of embryogenesis, and found average predictive accuracy of active cell distribution.",result
+2406.02369,Statistics,3,"Second, distributed lags of exposures may be used to identify critical exposure time-windows.",background
+1812.08914,Electrical Engineering and Systems Science,3,Experimental results show that the proposed hybrid model yields better performance and robustness than using each model individually.,result
+2110.06177,Statistics,6,"The designed framework is applicable in settings where (some) true labels are revealed after the prediction is performed, or when batches of labels become available in a delayed fashion.",result
+q-bio/0501035,Quantitative Biology,0,"Motivated by the finding that there is some biological universality in the relationship between school geometry and school biomass of various pelagic fishes in various conditions, I here establish a scaling law for school dimensions: the school diameter increases as a power-law function of school biomass.",result
+1103.5659,Quantitative Finance,2,Comparisons are made with traditional CPI-based and regression-based measures for their performance in following trend inflation and predicting future inflation.,method
+1610.07134,Physics,2,We find that the kinematic space could be intrinsically defined in the embedding space.,result
+1409.7170,Physics,3,The generation of MATH traps on the Si-face and the elimination of MATH traps on the C-face by wet oxidation may be caused by the oxidation reaction specific to the crystal faces.,uncertain
+astro-ph/0003021,Physics,0,BL Lacertae objects are extreme extragalactic sources characterized by the emission of strong and rapidly variable nonthermal radiation over the entire electromagnetic spectrum.,background
+0801.4835,Mathematics,2,This statement is equivalent to the known fact that the Segre product of two full polynomial rings (over some field MATH ) has the Gorenstein property if and only if the factors are generated by the same number of indeterminates.,background
+2001.05738,Physics,4,We discuss two limiting cases for the origin of radial age gradients in massive LTG bulges.,method
+1011.4188,Quantitative Biology,5,They augment the instruments available for checking model adequacy of point processes as well as discretized models.,result
+math/0403493,Mathematics,1,"We show that these subalgebras correspond, up to automorphisms, to uniformly ramified finite morphisms.",result
+math/9204217,Mathematics,0,"In the study of Dirichlet series with arithmetic significance there has appeared (through the study of known examples) certain expectations, namely (i) if a functional equation and Euler product exists, then it is likely that a type of Riemann hypothesis will hold, (ii) that if in addition the function has a simple pole at the point s=1, then it must be a product of the Riemann zeta-function and another Dirichlet series with similar properties, and (iii) that a type of converse theorem holds, namely that all such Dirichlet series can be obtained by considering Mellin transforms of automorphic forms associated with arithmetic groups.",background
+hep-ph/9210262,Physics,2,We also argue that no nuclear suppression is expected in the photoproduction of light hadrons at large MATH .,result
+math/9806014,Mathematics,2,It is shown that the twisted Hopf algebra MATH is self dual.,result
+0905.0994,Quantitative Biology,5,"To this aim, a possible strategy is to challenge the different statistical methods against data sets where the underlying phenomenon is completely known and fully controllable, like for example simulated ones.",background
+cond-mat/9911193,Physics,2,"The asymptotic scaling laws and the initial slip exponents MATH and MATH of the order parameter and the response function respectively, are calculated to the second order in MATH .",result
+astro-ph/0606546,Physics,4,The PNSs are found to show a significant amount of rotation (V/sigma >0.5) in the outer halo regions ( MATH MATH MATH ) of the ellipticals.,result
+2207.12373,Quantitative Biology,5,Our formulae apply to a wide range of single-unit dynamics and generalize to non-i.i.d. couplings.,result
+1911.13293,Physics,1,We study relativistic scattering of dark matter on highly degenerate electrons.,method
+2312.01813,Quantitative Finance,4,The structure of these optimal indemnities remains unchanged if there is a limit on the insurance premium budget.,result
+q-bio/0409018,Quantitative Biology,2,Here we developed an antigen microarray chip and used bioinformatic analysis to study a model of type 1 diabetes developing in non-obese diabetic (NOD) male mice in which the disease was accelerated and synchronized by exposing the mice to cyclophosphamide at 4 weeks of age.,method
+1712.08203,Physics,4,"We adopt an Euclidean approach and introduce a sufficient condition for reflection positivity, based on our MATH -transform, enabling us to construct non-trivial quantum fields by simply specifying compatible families of effective connected MATH -point functions.",result
+2006.02838,Physics,2,The last possibility is contentious but of special interest in view of the recent detection of black-hole mergers by LIGO/Virgo.,background
+2312.06214,Mathematics,0,As a sequel to [,uncertain
+math/9611204,Mathematics,0,"Let MATH be a free Lie algebra over a field MATH , MATH a non-trivial proper ideal of MATH , MATH an integer.",method
+1205.0336,Quantitative Finance,1,Jensen-Shannon divergence between two multivariate Gaussian distributions is employed as a discriminator and a recursive segmentation procedure is proposed.,method
+q-alg/9705022,Mathematics,3,The coloured two-parameter quantum universal enveloping algebra of MATH is considered as an example.,method
+1009.1779,Physics,12,In the end-of-inflation scenario fNL have similar properties to the vector curvaton scenario with additional anisotropic term.,result
+2001.03739,Physics,1,"However, to date its clinical applications have been limited by unpredictable fetal and maternal motion during image acquisition.",background
+0808.2314,Computer Science,1,"A ""very strong"" interference regime is derived for this channel setup.",result
+1206.6962,Statistics,4,"This work is motivated by the goal of finding interpretable sources of variability in gridded time series of vegetation index measurements obtained from remote sensing, and we demonstrate our methodology through an application of factor rotation of this data.",method
+2404.16150,Computer Science,2,"The state root is determined to be final by a protocol, often enforced by smart contracts on the anchoring blockchain, which may let the state roots be challenged or verify an accompanying validity proof.",background
+0809.2777,Physics,1,"A nonperturbative study of these propagators from first principles is possible in lattice simulations, but one must consider significantly large lattice sizes in order to approach the infrared limit.",background
+1204.3853,Computer Science,1,We propose to use high-order finite-volume techniques with block-structured adaptive mesh refinement (AMR) to reduce the computational cost.,method
+1710.09715,Mathematics,1,In the cases considered the normalized Lommel and Struve functions are MATH uniformly convex functions of order MATH on the determined disks.,result
+hep-ph/9710528,Physics,1,We find these systems highly unstable against strong decays and give a comparison with some of the previous literature.,result
+cond-mat/0007338,Physics,1,"In particular, I examine the structural principles that determine the nature of the lowest-energy structure, the physical reasons why some clusters are especially difficult to optimize and how the basin-hopping transformation of the potential energy surface enables these difficult clusters to be optimized.",method
+1101.0122,Statistics,2,"Finally, we apply our results to model patterns found in granular rod experiments.",method
+1712.07522,Economics,1,An existence theorem shows that the solution of an AR with a unit root of finite type is necessarily integrated of some finite integer MATH and displays a common trends representation with a finite number of common stochastic trends of the type of (cumulated) bilateral random walks and an infinite dimensional cointegrating space.,result
+astro-ph/9801283,Physics,8,This strip extends over a secondary mass range 2.0-3.5 M_sun.,result
+2304.11575,Economics,0,"Following the decision-theoretic approach to game theory, we extend the analysis of Epstein & Wang and of Di Tillio from hierarchies of preference relations to hierarchies of choice functions.",method
+math/0312294,Mathematics,2,"Its jump rates, tailored to give the process the quantum distribution MATH at all times MATH , typically exhibit singularities.",result
+cond-mat/0409670,Physics,1,"Specifically, we focus on the so-called simple and general epidemic processes that display continuous non-equilibrium active to absorbing state phase transitions whose asymptotic features are governed respectively by the directed (DP) and dynamic isotropic percolation (dIP) universality classes.",background
+math/9804073,Mathematics,0,Let X be a smooth projective surface.,method
+cs/0204019,Computer Science,2,We present examples of common investment strategies that fit into our framework.,method
+cs/0701088,Computer Science,3,This result is the foundation for two new proof methods.,result
+math/9704211,Mathematics,1,A positive function on the line is called ``peak-shaped'' if it is positive and convex except at one point.,background
+cs/0504051,Computer Science,0,This paper presents a stream-oriented architecture for structuring cluster applications.,method
+2205.03095,Mathematics,0,"The Cauchy problem for the stochastic nonlinear Schr\""odinger equation with multiplicative noise is considered where the nonlinear term is of power type and the noise coefficients are purely imaginary numbers.",method
+0909.1008,Statistics,0,We are grateful to all discussants of our re-visitation for their strong support in our enterprise and for their overall agreement with our perspective.,background
+2007.10269,Economics,5,"And the long-term may come quickly, especially if migration inflows are predictable to investors.",uncertain
+q-alg/9708011,Mathematics,0,We give three applications of general theory about braided endomorphisms from conformal inclusions developed previously by us.,method
+quant-ph/0010031,Physics,2,"Morse and harmonic oscillators serve as models for molecular bonds, and the standard control approach of using a sequence of frequency-selective pulses to address a single transition at a time is either not applicable or only of limited utility for such systems.",background
+2108.11546,Quantitative Biology,6,"At the same time, the two types of models exhibit very different characteristics when considering their computational and conceptual complexity.",uncertain
+0909.4896,Computer Science,2,The Event-B framework and its related tools B4free and ProB are used to conduct the experiments.,method
+2201.06583,Physics,0,We study novel effects in non-centrosymmetric superconductors arising from their unique coupling of Cooper-pair condensate and elasticity.,method
+1503.04979,Quantitative Finance,5,Using the derived formulas we present an example calibration to market data.,method
+1807.05296,Mathematics,3,We exploit the transformations to carry out a prior and a posteriori error analyses and to derive an efficient Monte Carlo sampling procedure.,method
+1908.00936,Electrical Engineering and Systems Science,2,As a possible solution to these restrictions we propose a multi-scale learned iterative reconstruction scheme that computes iterates on discretisations of increasing resolution.,method
+1001.1210,Computer Science,4,These results are based on some interesting combinatorial properties of a graph representation of the solutions.,method
+1710.11028,Statistics,2,"First, the expression dynamics (gene to gene variability) can be quantified more accurately, thanks to the measurement of lowly-expressed genes.",result
+1011.5993,Physics,3,"O IV] 28.59mu, from Spitzer/Infrared Spectrograph observations, is a factor of 2 lower in Seyfert 2s than Seyfert 1s.",result
+2009.06398,Computer Science,3,"As for learnability, an extension of the active learning framework better suited to the problem of approximating RNNs with FSMs is proposed, with the aim of better formalizing the problem of RNN approximation by FSMs.",method
+1606.06215,Electrical Engineering and Systems Science,4,It is shown that a quantified upper bound of the reconstruction error exponentially decreases as the estimation delay is increased.,result
+quant-ph/0410154,Physics,0,We elaborate on a model of quantum random walk proposed by Hillery et.,uncertain
+0804.4380,Physics,1,The action computed at the vacuum solution is given by the Dirac-Born-Infeld factor multiplied to that without the antisymmetric tensor field.,result
+cs/0207079,Computer Science,3,A homomorphic cryptosystem allows one to perform computations (operating in a group G) with encrypted information (without knowing the original message over H).,background
+2112.15114,Economics,2,"Using a control function approach with appropriate instrumental variables, we show that the conditional mean potential outcome can be nonparametrically identified.",result
+1801.05761,Statistics,2,"There are 63 participating countries and 14 benchmarking participants in TIMSS 2011, including 608,641 students, 49,429 teachers, 19,612 school principals, and the National Research Coordinators of each country.",background
+cs/0701125,Computer Science,1,Solomonoff's theory of universal induction formally solves the problem of sequence prediction for unknown prior distribution.,background
+hep-ph/9503312,Physics,1,"Also, this matrix is the natural reduction of a simple 5X5 seesaw mass matrix with one large scale, the 4X4 reduction of which predicts that a fourth neutrino would mix with the e and mu neutrinos in such a way that oscillations between them may occur just within the detection capability of the LSND (Liquid Scintillator Neutrino Detector) experiment.",result
+1311.6625,Quantitative Biology,0,"Hepatitis C virus helicase is a molecular motor that splits nucleic acid duplex structures during viral replication, therefore representing a promising target for antiviral treatment.",background
+2112.05098,Quantitative Biology,1,"A long-standing puzzle lies in the paradox of the plankton: many species of plankton feeding on a limited variety of resources coexist, apparently flouting the competitive exclusion principle (CEP), which holds that the number of predator (consumer) species cannot exceed that of the resources at a steady state.",background
+1406.0013,Statistics,2,This is the first generative model of its kind for directed graphs.,result
+1108.2611,Quantitative Finance,0,"We present a set of log-price integrated variance estimators, equal to the sum of open-high-low-close bridge estimators of spot variances within MATH subsequent time-step intervals.",method
+1006.1540,Mathematics,1,In this paper we study the representation of multi-ideals and of ideals of multilinear forms by smooth tensor norms.,method
+quant-ph/0409115,Physics,9,"Unlike in free space, differences in position-dependent emission rates and radiative line shifts influence cooperative decay in the dielectric.",result
+1811.02016,Computer Science,4,The skyrmion is propagated to the output end of the PMA-FM by passing a charge current through the SHM.,method
+1003.4878,Physics,5,Such levels of polarization maintained over time will be able to reduce the measurement times for such experiments and eliminate time dependent data corrections.,result
+1903.01652,Quantitative Biology,1,High-throughput phenotyping of colour is valuable for understanding plant biology and selecting for traits related to colour during plant breeding.,background
+1903.08425,Mathematics,3,We characterize classes of graphs having bounded MATH -vertex-brittleness for a class MATH of forests or a class MATH of outerplanar graphs in terms of forbidden obstructions.,result
+q-bio/0611077,Quantitative Biology,4,"The input of these compounds in proteomics analysis of membrane proteins is discussed, as well as future directions.",method
+math/9201253,Mathematics,1,These results are generalized to kappa =cf(kappa) < kappa (T) in the place of aleph_0.,result
+math/9411209,Mathematics,1,"The main goal is to present and verify algorithms for constructing these Gr\""obner basis counterparts.",method
+0803.3504,Statistics,0,Sensitivity indices when the inputs of a model are not independent are estimated by local polynomial techniques.,method
+2402.02201,Quantitative Biology,13,We recommended permissive underfeeding only in the early acute phase.,uncertain
+cond-mat/0308251,Physics,6,"Based on this scoring function, we develop a search algorithm for topological motifs called graph alignment, a procedure with some analogies to sequence alignment.",method
+1309.0039,Mathematics,0,A partial matrix is a matrix where only some of the entries are given.,background
+cs/0007035,Computer Science,0,We present a robust approach for linking already existing lexical/semantic hierarchies.,method
+1312.0335,Statistics,7,"In the second step, for each obtained causal ordering, a regulatory network is estimated using a penalized likelihood based method, while in the third step a consensus network is constructed from the highest scored ones.",method
+math/0409347,Mathematics,1,"This completes the classification of Riemannian harmonic spaces in the homogeneous case: Any simply connected homogeneous harmonic space is flat, or rank-one symmetric, or a nonsymmetric Damek-Ricci space.",result
+2005.01436,Quantitative Biology,0,It is a common belief that metamorphic proteins challenge the Anfinsen thermodynamic hypothesis (or dogma).,background
+hep-th/9407150,Physics,0,We show that the topological MATH term in MATH dimensions can be generated via spontaneous symmetry breaking in a generalized Abelian Higgs model.,result
+astro-ph/9407059,Physics,4,"The probability of physically separated galaxies projecting into an apparent compact group is non-negligible if most galaxies are distributed, as observed, in thin filaments.",uncertain
+1810.08759,Electrical Engineering and Systems Science,3,"Then, the stability conditions are derived in terms of linear matrix inequalities (LMIs) by utilizing Lyapunov function.",result
+cs/0701086,Computer Science,2,"This finding brought a new significance to the BP concept, which in the past was thought of as just a loop-free approximation.",result
+0704.1709,Statistics,0,Nous montrons comment il est possible d'utiliser l'algorithme d'auto organisation de Kohonen pour traiter des donn\'ees avec valeurs manquantes et estimer ces derni\`eres.,method
+cmp-lg/9410029,Computer Science,3,The similarity between LTAG and Dependency grammars is exploited in the dependency model of supertag disambiguation.,method
+1511.08718,Quantitative Finance,7,Our method is the fastest calibration of the Heston model developed so far and meets the speed requirement of practical trading.,result
+0802.3061,Computer Science,3,"In this paper, the physical characteristics of different grains, especially friction coefficient and elastic module, are very critical to determine the chip formation process and surface generation.",uncertain
+1104.2562,Quantitative Biology,5,"In this paper, we show that the conjecture does not generally hold, but also introduce a new concept, namely 2-overlap groves, which overcomes this problem.",result
+math/9903055,Mathematics,1,We construct some examples by wiring together rational tangles.,method
+2406.14187,Quantitative Biology,1,"The new generation in-situ mapper, fast and of low energy consumption, working at the level of single nanopore output, is in demand.",background
+1011.4673,Physics,5,"By comparing the results with a cooling function with exactly the same net effect but no thermally unstable regime, we find the following.",uncertain
+2211.16973,Statistics,4,"However, such relationship is often not directly available when explicitly considering inflation of type I error rates.",background
+2401.01004,Quantitative Biology,3,"These solutions are then selected based on a set of criteria that includes the G-means, F1-score, and AUC metrics.",method
+1701.02789,Statistics,1,"Our setting imposes a fixed total budget for sampling under various interventions, along with cost constraints on different types of interventions.",method
+cs/0309002,Computer Science,0,"This is a review of the article ""Government Preferences for Promoting Open-Source Software: A Solution in Search of A Problem"" by David Evans and Bernard J. Reddy.",method
+2206.02136,Computer Science,2,"However, the current IDV process depends on an additional human workforce to support online step-by-step guidance which is inefficient and expensive.",background
+2006.03454,Quantitative Biology,4,"Our results suggest that Solar UV MATH B MATH A play an important role in planning strategies of confinement of the epidemics, which should be worked out and set up during spring MATH summer months and fully implemented during low MATH solar MATH irradiation periods.",result
+cs/0209028,Computer Science,1,"The open architecture, achieved scale, and self-organizing structure of the Gnutella network make it an interesting P2P architecture to study.",background
+hep-lat/0010050,Physics,1,The phase diagram shows a continuous transition when gravity is coupled with a U(1) gauge field.,result
+2406.01908,Computer Science,3,"The new architecture PDHG-Net is designed by unrolling the recently emerged PDHG method into a neural network, combined with channel-expansion techniques borrowed from graph neural networks.",method
+cond-mat/0302135,Physics,3,We examine the magnetic phase diagram of the spin-1 ladder in detail and find an extended magnetization plateau at the fractional value MATH in agreement with the experimental observation for the spin-1 ladder compound BIP-TENO.,result
+1312.1397,Electrical Engineering and Systems Science,3,"Wormholes allow the adversary to violate the timing constraints of real-time control systems by delaying or dropping packets, and cannot be detected using cryptographic mechanisms alone.",background
+2008.07871,Quantitative Finance,0,We introduce a new software toolbox for agent-based simulation.,method
+1505.06828,Electrical Engineering and Systems Science,0,As tools for dynamic system modelling both conventional methods such as transfer function or state space representation and modern power flow based methods are available.,background
+1108.4790,Quantitative Biology,1,Such biological rhythms have notable periodicity despite the internal and external noise present in each cell.,background
+dg-ga/9609008,Mathematics,0,"Using a flow first introduced by J.P. Anderson, we obtain some existence theorems for harmonic maps from a noncompact complete Riemannian manifold into a complete Riemannian manifold.",result
+1906.09545,Physics,5,"This is accompanied by a switching of the dominant mechanism from anharmonic phonon-phonon coupling to coherent electron-phonon coupling, as manifested by a phase change of MATH in the electron temperature modulation.",result
+1104.3882,Mathematics,4,By repeatedly invoking the test on random elements of MATH we obtain the most efficient probabilistic method to date to find non-trivial Kloosterman sum zeros.,result
+2202.12282,Mathematics,3,"Combining with the work of Abouzaid and Imagi, we obtain constraints for the existence of nondegenerate MATH harmonic 1-forms.",result
+1003.0935,Mathematics,0,We prove that the q-Gaussian distribution introduced by Bozejko and Speicher is freely infinitely divisible for all q between zero and one.,result
+q-bio/0409030,Quantitative Biology,3,In kinetic terms water and chaperones may make the punctuated equilibrium of conformational changes less punctuated and help protein relaxation.,uncertain
+2211.06792,Quantitative Biology,1,"Therefore, it is crucial to investigate the interaction between drug-target proteins and small chemical molecules.",background
+math/0506108,Mathematics,0,Suppose MATH is a tracial von Neumann algebra embeddable into MATH (the ultraproduct of the hyperfinite MATH -factor) and MATH is an MATH -tuple of selfadjoint generators for MATH .,method
+alg-geom/9403004,Mathematics,1,"On the other hand, Q induces a toric Gorenstein singularity Y, and we construct a flat family over M(Q) with Y as special fiber.",result
+1905.04787,Electrical Engineering and Systems Science,1,Forty-two walnuts were scanned with a laboratory X-ray set-up to provide not only data from a single object but from a class of objects with natural variability.,method
+physics/0503119,Physics,8,We conclude that changes in the temperatures of the oceans are probably the cause of the changes of pre-historic atmospheric CO_2 concentration.,result
+math/0112048,Mathematics,2,It is shown here that the critics of Prop. 1 have misunderstood Newton's fundamental limit argument by neglecting to consider the justification for this limit which he gave in Lemma 3.,result
+quant-ph/0406009,Physics,3,The localized pattern is a model for energy confinement state (fusion) in plasma.,uncertain
+1310.5951,Statistics,3,"Within this constrained setting, most work has focused on filtering and less attention has been paid to the other aspects of Bayesian state-space inference, which tend to be more challenging.",background
+2207.11347,Computer Science,3,"However, there is no clear winner.",uncertain
+0902.0240,Statistics,3,"An active set algorithm that can efficiently compute such estimators is proposed, and a characterization of the solution is provided.",result
+2201.02828,Quantitative Finance,1,We show that within the log-return i.i.d.,uncertain
+1511.04271,Computer Science,2,"Using insights gleaned from the second proof, we define a suitable enhancement of the algorithm ALBA, which we use prove the canonicity of certain syntactically defined classes of DLE-inequalities (called the meta-inductive inequalities), relative to the structures in which the formulas asserting the additivity of some given terms are valid.",result
+hep-th/9704162,Physics,1,Difficulties that arise in applications of finiteness conditions to discrete light-cone quantization are discussed.,method
+1301.5467,Quantitative Finance,0,"We consider the pricing of American put options in a model-independent setting: that is, we do not assume that asset prices behave according to a given model, but aim to draw conclusions that hold in any model.",method
+1909.05937,Quantitative Biology,0,Grid diagrams with their relatively simple mathematical formalism provide a convenient way to generate and model projections of various knots.,background
+1502.03153,Statistics,7,"Formulated in a fully Bayesian framework, a Whittle likelihood based Markov chain Monte Carlo (MCMC) algorithm is developed for automated model fitting and for conducting inference on associations between outcomes and spectral measures.",method
+2106.14404,Quantitative Finance,5,Liquidity providers take on market risk as a liquidity provider in exchange for earning commissions on each trade.,background
+1610.00087,Computer Science,1,"Current waveform-based models have generally used very few (~2) convolutional layers, which might be insufficient for building high-level discriminative features.",background
+1212.3888,Quantitative Biology,3,We also argue that our approach is elementary in the sense that it can be understood as simple matrix multiplication where matrices are rectangular and indexed by ordered-partitions of varying sizes.,result
+0805.3129,Quantitative Finance,2,Then we extend the Newton's laws to models in linear spaces of arbitrary dimension with the help of matrix rates of return.,result
+2402.07134,Quantitative Finance,3,We also conduct extensive backtests based on joint elicitability of the pair of VaR and ES during the out-of sample period.,method
+2308.11762,Electrical Engineering and Systems Science,3,"In this paper, we propose calculating the AUV acceleration vector based on past DVL measurements and using it as an additional update to increase the system's accuracy.",method
+2106.15003,Economics,5,The number does not change with the sample size.,uncertain
+astro-ph/9709188,Physics,5,"MGFLD is an implementation of neutrino transport that simultaneously (a) is multigroup and (b) simulates with greater realism the transport of neutrinos in opaque, semitransparent, and transparent regions.",background
+2312.16710,Economics,3,"Questionnaries used: Health-Related Quality of life (EuroQol EQ-5D-3L questionnaire); financial toxicity (COST questionnaire); productivity loss (WPAI-GH, Work Productivity and Activity Impairment Questionnaire: General Health), and out-of-pocket expenses.",method
+0712.0275,Quantitative Biology,2,We examine the effects of altering the distribution latency and infectious times by comparing the key results after simulation with exponential and gamma distributions in a homogeneous mixing model aswell as a model with regional divisions connected by a travel intensity matrix.,method
+1609.07855,Quantitative Biology,7,"Reducing the many-body problem to a simple two-body problem by imagining predator and nearest prey to be connected by a Hookean bond, all features of the model such as prey density and sighting ranges merge into the effective binding constant.",result
+1703.03965,Mathematics,0,We proposed a new penalized method in this paper to solve sparse Poisson Regression problems.,method
+1307.5546,Physics,1,The construction is based on fundamental solutions of the quantum Yang-Baxter equation pertaining to quantum algebra symmetries and their quantizations (q-deformations).,method
+1612.03428,Statistics,1,"These methods require the definition of a graph, which is typically derived by estimating the effective connectivity between brain regions through the optimization of an ill-posed inverse problem.",background
+math/0101270,Mathematics,3,The basic information about them (e.g. their existence and the density of the eigenvalues) comes mostly from the Selberg trace formula: the rest is conjectural with support from extensive numerical computations.,background
+1205.6160,Quantitative Finance,1,Two settings are considered.,method
+math/9903156,Mathematics,0,This article contains the results of two types.,uncertain
+1206.6854,Computer Science,4,The resulting benefits are illustrated by examples.,result
+1901.03077,Physics,4,We present the expected performance in the different detection modes and present the first results using an intense high-order harmonic generation (HHG) source.,method
+1904.12341,Quantitative Biology,2,"In this chapter, we describe methods for the statistical analysis of high-throughput phenotyping (HTP) data with the goal of enhancing the prediction accuracy of genomic selection (GS).",method
+astro-ph/9904145,Physics,3,The impact also decreases the beam collimation.,result
+1606.04622,Mathematics,0,"Using a new approach, for spectrally negative L\'evy processes we find joint Laplace transforms involving the last exit time (from a semi-infinite interval), the value of the process at the last exit time and the associated occupation time, which generalizes some previous results.",result
+1502.06104,Electrical Engineering and Systems Science,2,This approach finds interesting applications when switching comprises costs and should be avoided.,uncertain
+2407.14786,Mathematics,5,Numerical examples show that SM-SPSA scales better which makes it the preferred solution method for large problem instances.,result
+2010.15851,Physics,2,"Nature Physics 11, 566 (2015)].",uncertain
+1111.1931,Physics,0,The formation of trapped surfaces in the head-on collision of shock waves in conformal and non-conformal backgrounds is investigated.,method
+1304.6158,Quantitative Biology,2,"We developed a system dynamics model to simulate the differentiation and re-differentiation process of T-helper cells, based on gene expression levels of T-bet and GATA-3 during differentiation of these cells.",method
+0707.3167,Mathematics,0,"In despair, as Deligne (2000) put it, of proving the Hodge and Tate conjectures, we can try to find substitutes.",background
+1806.04692,Physics,0,"We present results from the deep Chandra observation (105 ksec), together with new Giant Metrewave Radio Telescope and Very Large Array data of the AGN outburst in the radio-loud galaxy group 3C 88.",method
+2109.00127,Computer Science,3,"We highlight relevant recent developments, including approaches that synthesize blackbox and theory-driven modeling, accounts that recast heuristics and biases as forms of bounded optimality, and models that characterize human theory of mind and communication in decision-theoretic terms.",background
+1608.03968,Electrical Engineering and Systems Science,3,"For performance benchmark, the case of cooperative users that all belong to the same entity is considered, where they share all the required information with the central controller so as to minimize their total energy cost.",method
+hep-th/9111057,Physics,1,"We first integrate over the zero mode assuming that the MATH parameter takes an integer value, subsequently we continue the parameter to an arbitrary real number.",method
+cs/0307017,Computer Science,4,"In the first, the agent has to decide how to allocate its deliberation time across anytime algorithms running on different problem instances.",method
+1308.2557,Quantitative Biology,2,We argue that the suggested method of visualisation can both validate already known specifics of associations between disorders and identify novel never noticed association patterns.,result
+physics/0512266,Physics,0,"We study the topology of several music recommendation networks, which rise from relationships between artist, co-occurrence of songs in playlists or experts' recommendation.",method
+1712.09864,Computer Science,7,Our proposed idea has been extensively tested in simulation using network simulator NS-3 and simulation results show that we are able to improve the packet delivery ratio with slight increase in normalized routing overhead.,result
+q-bio/0509035,Quantitative Biology,1,This model is motivated by the process of bacterial transformation.,background
+0708.1529,Computer Science,2,"Using the (monotone) interpolation by a communication game technique we establish an exponential-size lower bound on refutations in a certain, considerably strong, fragment of resolution over linear equations, as well as a general polynomial upper bound on (non-monotone) interpolants in this fragment.",result
+1807.09595,Economics,2,This speculation is hoped to be first step towards whole pictures of thermodynamical paradigm of economics.,uncertain
+0812.3426,Quantitative Biology,3,"In this paper, we develop a computational approach to explore the relatively low populated transition or intermediate states in biomolecular folding pathways, based on a topological data analysis tool, Mapper, with simulation data from large-scale distributed computing.",method
+2401.17493,Mathematics,4,"In diffeomorphic image registration, the set of admissible spatial transformations is restricted to maps that are smooth, one-to-one, and have a smooth inverse.",background
+math/9411236,Mathematics,0,The main result of this paper is a probabilistic construction of finite rigid structures.,result
+1906.09861,Quantitative Biology,1,"We aim in particular at a quantitative understanding of (i) the roles played by the separate and independent miRNA biosynthesis channels (one involving a miRNA-decoy system regulated by an exogenous controller, the other given by transcription from a distinct genomic locus) that appear to be crucial for the differentiation program, and of (ii) how competition to bind miRNAs can efficiently control molecular levels in such an interconnected architecture.",method
+2106.10339,Computer Science,7,Our study generates statistical evidence on the practical feasibility of sharing pandemic data with privacy guarantees and on how to balance the statistical utility of released information during this process.,result
+1610.06598,Quantitative Biology,3,"Theoretical studies have determined that stimulus-dependent correlations that increase with firing rate can have beneficial effects on information coding; however, we still have an incomplete understanding of what circuit mechanisms do, or do not, produce this correlation-firing rate relationship.",background
+1202.3711,Computer Science,0,"We present a novel approach to constraint-based causal discovery, that takes the form of straightforward logical inference, applied to a list of simple, logical statements about causal relations that are derived directly from observed (in)dependencies.",method
+astro-ph/9506031,Physics,0,The pseudo-spectral method is proposed for following the evolution of density and velocity fluctuations at the weakly non-linear stage in the expanding universe with a good accuracy.,method
+0804.4165,Mathematics,1,"For MATH the homotopy category of locally constant MATH -operads is equivalent to the homotopy category of classical nonsymmetric, braided and symmetric operads correspondingly.",result
+1205.0877,Quantitative Finance,1,"Then, we investigate the possible consequences of instabilities in empirical correlation coefficient measurements on optimal portfolio selection.",method
+0704.0034,Quantitative Biology,0,"This is a supplement to the paper arXiv:q-bio/0701050, containing the text of correspondence sent to Nature in 1990.",background
+1504.04102,Quantitative Finance,0,Economic systems are similar with physic systems for their large number of individuals and the exist of equilibrium.,background
+q-bio/0512031,Quantitative Biology,2,A number of experiments have given an idea how arthropods might use allothetic or idiothetic signals to perceive their orientation and moving speed.,background
+1304.6753,Electrical Engineering and Systems Science,2,The aggregator responsible for scheduling the charge of the vehicles has two goals: 1) to provide a hard QoS guarantee to the vehicles at the lowest possible cost; 2) to offer load or generation following services to the wholesale market.,background
+math/9907186,Mathematics,0,"We reconsider the percolation approach of Russo, Aizenman and Higuchi for showing that there exist only two phases in the Ising model on the square lattice.",method
+1202.0428,Quantitative Biology,0,Organogenesis is a tightly regulated process that has been studied experimentally for decades.,background
+1503.08473,Electrical Engineering and Systems Science,3,The analyses of the two problems rely on the recently developed bearing rigidity theory.,method
+hep-ph/0009008,Physics,3,Our calculations reproduce well the total cross sections and elastic slopes \cite{k3p}.,result
+1810.01372,Quantitative Finance,0,In this paper we present formulas for the valuation of debt and equity of firms in a financial network under comonotonic endowments.,result
+1810.03494,Quantitative Finance,0,We provide an exact analytical solution of the Nash equilibrium for MATH - price auctions.,result
+1012.1416,Statistics,3,"A state-of-the-art CDOM method employs a kernel-based dependency measure, but it has a drawback that the kernel parameter needs to be determined manually.",background
+2112.04844,Mathematics,2,If MATH we characterize the simplicial complexes MATH for which MATH or MATH .,result
+1909.11718,Physics,3,We show how a generalized version of Bakry-Emery theory can be adapted to this case of a hypoelliptic generator which is inspired by F. Baudoin (2017).,result
+1106.6320,Quantitative Biology,1,"Its usefulness derives largely from its conceptual and mathematical simplicity; however, it incorrectly assumes all individuals have the same contact rate and contacts are fleeting.",background
+1701.00112,Quantitative Finance,0,This paper presents a multinomial method for option pricing when the underlying asset follows an exponential Variance Gamma process.,method
+math/9602211,Mathematics,0,These notes are the outgrowth of a series of lectures given at MSRI in January 1995 at the beginning of the special semester in complex dynamics and hyperbolic geometry.,background
+2306.06150,Economics,5,The effect of each of the six Foundation FRO customer loyalty model shahrvand is different chain stores.,uncertain
+2108.02651,Mathematics,2,"11:13, 2021], and conclude with a mathematically, numerically and computationally favorable model-solver-reductor ensemble.",uncertain
+q-bio/0410023,Quantitative Biology,0,We showed in this paper that similarity network can be used as an powerful tools to study the relationship of tRNA genes.,result
+1910.13136,Computer Science,1,An alternative method to obtain the all-in-focus image is to fuse several images focusing at different depths.,background
+0805.3964,Computer Science,2,"In these applications, a recurrent problem is the lack of samples to perform an adequate estimate of the joint probabilities between element states.",background
+1302.1440,Quantitative Biology,5,5) How do we expect that fluctuation rates for counts of higher order taxa should compare with fluctuation rates for number of species?,background
+2206.12749,Computer Science,1,"We develop a robust resilient diffusion least mean Geman-McClure-estimation (RDLMG) algorithm based on the cost function used by the Geman-McClure estimator, which can reduce the sensitivity to large outliers and make the algorithm robust under impulsive interferences.",method
+1404.3041,Electrical Engineering and Systems Science,0,The evaluation of multiple target tracking algorithms with labelled sets can be done using the labelled optimal subpattern assignment (LOSPA) metric.,background
+1407.5907,Physics,1,Measurements of the forward-backward asymmetry of the light meson in the MATH rest frame yield MATH and MATH .,result
+math/9201202,Mathematics,2,"Several results from there are strengthened, in particular: 1.",result
+2107.10331,Electrical Engineering and Systems Science,3,"The latter can be generated using an MRI scanner's first order gradient coils and adjusted on a per-slice basis, in order to correct for through-plane (""z"") magnetic field gradients.",method
+math/0501454,Mathematics,0,"We calculate the dimension of the locus of elliptic surfaces over P^1 with a section and a given Picard number, in the corresponding moduli space.",result
+0810.0301,Physics,1,A gamma-ray signal was detected with high statistical significance for the observations taken during several months in the 2006-2007 observing season.,result
+2011.11691,Statistics,0,"In the summer of 2017, the National Basketball Association reduced the number of total timeouts, along with other rule changes, to regulate the flow of the game.",background
+1910.14460,Quantitative Biology,4,"Finally, we analyze a dataset of heart diseases patients from a New Jersey statewide data-base MIDAS (Myocardial Infarction Data Acquisition System, in order to show that the network data improve on the prediction of important patient outcomes such as death or cardiovascular death, when compared with the standard statistical analysis.",method
+q-alg/9501012,Mathematics,1,"B 311 (1993), 202) are classified.",uncertain
+2106.10259,Electrical Engineering and Systems Science,3,We test our approach on a diverse set of 100 speakers with disordered speech and find median relative word error rate improvement of 71% with only 50 short utterances required per speaker.,result
+1110.2298,Physics,2,Correct consideration of quantum jumps leads to either the traditional master equation or the Jones-Hore master equation.,result
+1612.05952,Quantitative Finance,2,The eigenvector centrality robustly identifies the backbone of the minimum spanning tree defined on the return networks as well as the primary cluster in the multidimensional scaling map.,result
+1001.3003,Quantitative Finance,2,"Motivated by recent ""tail-wing"" refinements of this moment formula, we first derive a novel tail expansion for the Heston density, sharpening previous work of Dragulescu and Yakovenko [",result
+1912.08916,Economics,3,These were reviewed in terms of their economic characteristics in order to complement research in the fields of defence and security.,method
+0708.4022,Quantitative Finance,5,"A GARCH(1,1) process can only reproduce some asymmetry.",uncertain
+1812.06448,Mathematics,4,Additional bounds are given for MATH and MATH .,result
+2005.11255,Quantitative Biology,0,Living systems produce copies of information-carrying molecules such as DNA by assembling monomer units into finite-length oligomer (short polymer) copies.,background
+1906.11663,Computer Science,1,While detection generates a verdict for an image it provides no insight into the manipulation.,background
+2309.01776,Mathematics,0,Octonion algebras are certain algebras with a multiplicative quadratic form.,background
+2004.01672,Physics,2,The results are further supplemented by a fully relativistic particle in cell (PIC) code OSIRIS in 2D geometry.,method
+astro-ph/0208415,Physics,1,"CCD images from three epochs spanning a period of 11 years are used: 1987 from Las Campanas, and 1991 and 1998 from CTIO.",method
+2403.09265,Economics,11,"While the study focuses on Germany, the analysis is relevant beyond and feeds into the broader discussion about pricing rules in non-convex markets.",uncertain
+0812.4897,Mathematics,0,We find an interpretation of the complex of variational calculus in terms of the Lie conformal algebra cohomology theory.,result
+1512.02592,Computer Science,3,An example of a minimum bitrade is represented using generator matrices in the reduced echelon form.,uncertain
+q-alg/9710033,Mathematics,2,In the last section we list and give quantizations for all classical r-matrices in MATH .,method
+1706.08303,Physics,3,"We find that, in order to achieve bright single photon emission with high quantum efficiency, the excitation wavelength has to be matched to the emitter.",result
+1105.5900,Computer Science,4,"The analysis will show that Ethane, though simple, can solve search problems in a faster and more robust way than well-known panmitic and distributed algorithms very popular in the literature.",result
+2002.05253,Economics,2,We propose a method for bounding direct and indirect effects in the presence of such complications using a method that is based on a sequence of linear programming problems.,method
+2408.00047,Computer Science,4,"In this paper, we first benchmark a state-of-the-art method on four real-life workflows from the nf-core workflow repository.",method
+math/9407213,Mathematics,2,A Favard type theorem is proved for each type.,result
+2304.12843,Economics,2,"Afterwards, a subrule that is dictatorial or strategy-proof of range 2 must be applied, and the selected subrule may differ depending on the answers of the first step.",uncertain
+1706.03836,Quantitative Biology,2,Here we show that the long timescales measured at the individual neuron level in freely-behaving rats during the awake state are abrogated during non-REM (NREM) sleep.,result
+1602.03200,Quantitative Biology,3,These tradeoffs mandate investigation of optimal strategies that minimize the severity of the epidemic by prioritizing allocation of vaccine to specific subpopulations.,background
+1203.2199,Quantitative Biology,3,We verify these calculations using Monte-Carlo where we also compare critical and off-critical results.,method
+1808.02334,Statistics,1,"Ideally, with adequate problem statements, to formulate and solve the topology design problem using a standard topology optimization process, such as SIMP (Simplified Isotropic Material with Penalization) is possible.",background
+cmp-lg/9604018,Computer Science,3,"The measures are demonstrated in a large experiment, in which they are used to analyze the results of roughly 300 classifiers that perform word-sense disambiguation.",method
+1508.01335,Physics,4,"By an appropriate generalization of quantum framework and measurement postulates, in particular taking into account freedom of choice, local realism agrees with quantum mechanics and the performed experiments, also involving single qubit coherence and a weaker version of the Bell test, Einstein-Podolsky-Rosen steering.",result
+1610.09985,Quantitative Biology,6,Experiments in frog egg extract confirm the main theoretical predictions.,result
+1511.01535,Electrical Engineering and Systems Science,4,"The performance enhancement of our algorithms compared with a recent rate control algorithm, called EMBARC, is evaluated by using the network simulator ns2.",method
+1302.6660,Mathematics,9,"In contrast, our result shows that these folded algebraic-geometric codes {\em themselves} have the claimed list decoding property.",result
+astro-ph/0407141,Physics,1,"Two dust shells are seen in IRAS and MSX images, which themselves are situated in a shell of CO.",result
+0804.0149,Computer Science,1,They are called small worlds.,background
+astro-ph/9802116,Physics,8,"C]/[CO] abundance ratio to 10%, close to the observed value.",uncertain
+cond-mat/0003035,Physics,0,We study metallization of molecular hydrogen under pressure using exact exchange (EXX) Kohn-Sham density-functional theory in order to avoid well-known underestimates of band gaps associated with standard local-density or generalized-gradient approximations.,method
+1808.06553,Electrical Engineering and Systems Science,0,"The Z Transform is a mathematical operation in signal processing, which gives a tractable way to solve linear, constant-coefficient difference equations.",background
+2112.01473,Computer Science,2,"As neural volumetric rendering methods require dense sampling of the underlying functional scene representation, at hundreds of samples along a ray cast through the volume, they are fundamentally limited to small scenes with the same objects projected to hundreds of training views.",background
+2312.03546,Mathematics,7,For this we provide an elliptic-parabolic solenoidal Lipschitz truncation that might be of independent interest.,method
+1501.07056,Computer Science,4,"Several benefits of Cloud computing such as monetary benefits, environmental benefits and remote data access for management of data such as university database can be used in education sector.",background
+2401.03068,Quantitative Biology,0,"Computational biology continues to spread into new fields, becoming more accessible to researchers trained in the wet lab who are eager to take advantage of growing datasets, falling costs, and novel assays that present new opportunities for discovery even outside of the much-discussed developments in artificial intelligence.",background
+1703.09726,Computer Science,8,"Building on the techniques of Ara\'ujo et al., we prove that when MATH is a forest, computing MATH is MATH -hard parameterized by the size of a largest connected component of MATH , and that computing MATH is MATH -hard parameterized by MATH .",result
+1502.04666,Computer Science,2,"The resources available for these non-professional broadcasters however are limited and unstable, which potentially impair the streaming quality and viewers' experience.",background
+1507.07126,Electrical Engineering and Systems Science,4,The theoretical results are illustrated by numerical simulations on a set of representative examples that confirm their effectiveness and ease of application.,result
+1808.03701,Physics,4,"In the bottom-up motivation, we construct a grand unified theory based inflationary model with an additional conformal symmetry and study not only inflation but also provide predictions related to particle physics.",method
+cs/0309020,Computer Science,1,"We also give an analytic solution of the equations, and some closed expressions for these thresholds, in an expansion around large MATH .",result
+0912.0758,Computer Science,5,Root Raised Cosine (RRC) and Raised Cosine (RC) Pulse shaping filters have been used for comparison.,method
+0905.2233,Physics,2,"We find a total of 17 high redshift (4.39 < z < 5.67) LAE candidates down to a limiting flux of 1.9x10^(-18) ergs/s/cm (~0.1L* at z~5), 13 of which we classify as high quality.",result
+2407.00022,Quantitative Finance,0,Entropy is a very useful concept from physics that tries to explain how a system behaves from a point of view of the thermodynamics.,background
+1510.02292,Quantitative Finance,0,Long-term relative arbitrage exists in markets where the excess growth rate of the market portfolio is bounded away from zero.,uncertain
+1606.06699,Electrical Engineering and Systems Science,4,"To improve the system resilience, we introduce a detector in the control architecture and focus on stealthy attacks that cannot be detected but are capable of compromising safety.",method
+hep-ph/9710389,Physics,0,Using an effective lagrangian description we analyze possible new physics contributions to the most relevant muon number violating processes: MATH and MATH -- MATH conversion in nuclei.,method
+1805.11566,Physics,3,The target selection was made based on profile-fitting of the Sodium doublets and the detection of C2 lines.,method
+1702.08694,Statistics,1,"While recent progress has been made regarding this challenge for binary features, we here present the first solution for continuous features.",result
+1003.2521,Quantitative Finance,3,The main result of the paper is to show that the value function of the control problem is the unique viscosity solution of the Hamilton-Jacobi-Bellman equation.,result
+math/9504229,Mathematics,0,Some identities are presented that generalize the formula x^3 = 3x floor(x floor(x)) - 3 floor(x) floor(x floor(x)) + floor(x)^3 + 3 frac(x) frac(x floor(x)) + frac(x)^3 to a representation of the product x_0x_1 ... x_{n-1}.,result
+hep-ph/9211308,Physics,1,We show that the widely used Principle of Minimum Sensitivity (PMS) is disfavored since it does not satisfy these requirements.,result
+1006.1232,Physics,0,"Localization lengths of the electrons and holes in InGaN/GaN quantum wells have been calculated using numerical solutions of the effective mass Schr\""odinger equation.",method
+2311.16529,Statistics,1,"It is widely used to study the effect of time-varying interventions that have the potential to be frequently adaptive, such as those delivered through smartphones.",background
+math/9909055,Mathematics,0,In this note we prove that the vertex operator superalgebras associated to the unitary representations of the N=2 superconformal algebra are rational.,result
+1411.1896,Physics,3,"Several interesting micro- structural features were observed during tensile deformation such as slip, phase transformation and pentagonal structure in necking region affecting the plastic deformation behaviour of single crystal copper nanowire.",result
+hep-ph/9502324,Physics,2,"In the limit of vanishing wave-vector the infrared singularities disappear, but in a way that raises the possibility for formally higher orders of the Braaten-Pisarski scheme to equally contribute at next-to-leading order when the wave-vector is of the order of or less than the magnetic-mass scale.",result
+cs/0212008,Computer Science,4,We present a careful error analysis of our algorithm and show that the reconstruction errors are of second-order accuracy.,result
+1807.05783,Physics,1,"Here, we propose a generalized definition of the scattering volume characterizing the short-range interactions in odd-parity waves, obtained from an analysis of the MATH -wave component of the two-body threshold wave function.",method
+2310.08939,Statistics,3,"In this work, we use this equivalence to derive safe screening rules that can be used to discard inessential samples.",result
+1111.3561,Physics,2,"There has been several attempts to quantify the amount of contextuality for specific quantum systems, for example, in the number of rays needed in a KS proof, or the number of terms in certain inequalities, or in the violation, noise sensitivity, and other measures.",background
+1010.6284,Quantitative Biology,0,Theoretical and computational tools that can be used in the clinic to predict neoplastic progression and propose individualized optimal treatment strategies to control cancer growth is desired.,background
+1403.4172,Mathematics,0,"Motivated by the classical type decomposition of von Neumann algebras, and various more recent extensions to other structures, we develop a type decomposition theory for general posets.",method
+1112.3555,Electrical Engineering and Systems Science,0,"In decentralized systems, branching behaviors naturally arise due to communication, unmodeled dynamics and system abstraction, which can not be adequately captured by the traditional sequencing-based language equivalence.",background
+cs/0110035,Computer Science,5,"Among the meta-interpreters that are analysed correctly are a proof trees constructing meta-interpreter, different kinds of tracers and reasoners.",result
+2101.04793,Electrical Engineering and Systems Science,7,"Different from existing approaches, our newly designed model is domain-free and generalizable to various medical images.",result
+1304.0681,Quantitative Biology,2,"The aligner is complemented with a careful strategy to detect splice junctions based on the division of RNA reads into short segments (or seeds), which are then mapped onto a number of candidate alignment locations, providing useful information for the successful alignment of the complete reads.",method
+0903.4783,Quantitative Finance,0,"In this paper, we present theorems specifying the critical values for series associated with debts arranged in the order of their duration.",result
+alg-geom/9608034,Mathematics,0,"In this article we prove, in a simple way, that for any complete toric variety, and for any Cartier divisor, the ring of global sections of multiples of the line bundle associated to the divisor is finitely generated.",result
+q-bio/0401041,Quantitative Biology,2,"Hence, it is not trivial to discriminate between an equiprobability distribution and non-equally distributed probabilities when knowing only frequencies.",uncertain
+math/0106255,Mathematics,0,We introduce two families of non-commutative symmetric functions that have analogous properties to the Hall-Littlewood and Macdonald symmetric functions.,method
+1304.5567,Physics,1,"Here, we report high mobility (>60 cm2/Vs at room temperature) field-effect transistors that employ unencapsulated single-layer MoS2 on oxidized Si wafers with a low level of extrinsic contamination.",result
+hep-ex/0212046,Physics,4,Our preliminary results are marginally consistent with the first observation of eta(1440) in two-photon collisions by the L3 experiment.,result
+math/9304215,Mathematics,1,Let us say that the approach that we are going to present may be characterized as external.,uncertain
+math/9201287,Mathematics,0,We study scaling function geometry.,method
+2307.16818,Physics,0,"Short-range correlated (SRC) nucleon pairs, which are strongly interacting nucleons at short inter-particle distances, can reveal properties of the effective nucleon-nucleon (\textit{NN}) interaction at short distance scales.",background
+2107.04873,Statistics,4,"In contrast to Bayesian approaches for model selection, our generalized fiducial approach completely avoids the problem of simultaneously having to specify arbitrary prior distributions for model parameters and penalize model complexity; our approach allows for inference directly on the model complexity.",result
+1110.4168,Statistics,4,"We derive simple algorithms to generate RGs, from given DAGs or RGs, and also to generate summary and ancestral graphs in a simple way by further extension of the RG-generating algorithm.",result
+0704.3808,Quantitative Biology,8,"Our steady state degree distribution is however to broad to be consistent with data, thereby suggesting that selective pruning acts as a main additional constraint on duplicated genes.",result
+cond-mat/0112316,Physics,0,The mean field theory of a spin glass with a specific form of nearest and next nearest neighbor interactions is investigated.,method
+q-bio/0401033,Quantitative Biology,1,"Graphical models that have been applied towards these problems include hidden Markov models for annotation, tree models for phylogenetics, and pair hidden Markov models for alignment.",background
+hep-th/9210092,Physics,0,"Supersymmetric theories in four dimensions with chiral superfields have very rich BRS cohomology, which gives rise to potential anomalies in theories that contain composite antichiral spinor superfields.",background
+2104.07566,Electrical Engineering and Systems Science,3,ACAM is designed to suppress extreme noise in the large scale feature maps while MSAM preserves high-frequency texture details.,method
+math/9705202,Mathematics,0,In this paper a new explicit integral formula is derived for solutions of the tangential Cauchy-Riemann equations on CR q-concave manifolds and optimal estimates in the Lipschitz norms are obtained.,result
+cs/0702100,Computer Science,0,This paper presents a class of multi-channel cosine-modulated filter banks satisfying the perfect reconstruction (PR) property using an IIR prototype filter.,method
+cs/9809102,Computer Science,0,"In this paper, three new dynamic multicast routing algorithms based on the greedy tree technique are proposed; Source Optimised Tree, Topology Based Tree and Minimum Diameter Tree.",method
+1012.2628,Computer Science,6,"Finally, using simulations, it is confirmed that the proposed framework yields accurate estimates of the throughput capacity and delay distribution and captures the vital trends and tradeoffs in these networks.",result
+2005.06825,Electrical Engineering and Systems Science,4,"In order to analyze the detection capability for IFs, definitions of guaranteed detectability are introduced, which is an extension and generalization of the original fault detectability concept focused on permanent faults (PFs).",method
+1103.6053,Physics,1,"We find J/ MATH production is suppressed in Au-Au, but high energy J/ MATH are not suppressed in d-Au or Cu-Cu. Non",result
+quant-ph/0106042,Physics,6,A theorem is proved that significantly reduces the number of entanglement monotones that must be looked at to find the maximal probability of transforming one multipartite state to another.,result
+1610.09404,Quantitative Finance,1,"They have become popular in recent years as they provide investors access to a great variety of commodities, ranging from precious metals to building materials, and from oil and gas to agricultural products.",background
+cond-mat/9803009,Physics,4,"These features are examined by the variational calculation and are favorably discussed in connection with recent experimental results of neutron inelastic scattering in the inorganic spin-Peierls system, CuGeO MATH .",method
+0707.1913,Computer Science,4,"We investigate the case of the Project Gutenberg corpus, where most documents are in ASCII format with preambles and epilogues that are often copied and pasted or manually typed.",method
+2006.02541,Economics,5,"Applying the proposed test to the market share data from the Dominick's Finer Foods retail chain, we find that a common \textit{ad hoc} procedure to deal with zero market shares in analysis of differentiated products markets results in a failure to satisfy the conditions for both the consistency and the root-n asymptotic normality.",result
+1503.01224,Computer Science,4,The key of our solution is to introduce a module consisting of an encoding layer and a temporal pyramid pooling layer.,method
+q-alg/9609023,Mathematics,0,The standard and anti-standard ordered operators acting on two-dimensional q-deformed phase space are shown to satisfy algebras which can be called W_\infty.,result
+cmp-lg/9408016,Computer Science,4,An ALE implementation of a theory for German proposed by Hinrichs and Nakazawa (1994) is used as example and the ALE grammar is included in the appendix.,method
+1807.11887,Statistics,0,We demonstrate applications of the Gaussian process-based landmarking algorithm proposed in [,uncertain
+dg-ga/9605003,Mathematics,2,"These Lie algebras are related by the exact sequence: MATH where MATH is considered as a trivial Lie algebra, and MATH is the map sending each closed one-form to its cohomology class.",uncertain
+math/0607470,Mathematics,0,"Let G be a group and let O_G denote the set of left orderings on G. Then O_G can be topologized in a natural way, and we shall study this topology to answer three conjectures.",method
+1412.1298,Quantitative Finance,0,In this paper we treat a gas storage valuation problem as a Markov Decision Process.,method
+1110.5516,Quantitative Finance,2,"This is an interesting topic that has not yet expired and on which there is much to research, do it is an area where there are many challenges.",background
+2401.03121,Mathematics,7,The output passenger exit flows are closer to the actual one compared to the two benchmark models (shortest path and uniform path choice).,result
+1110.1283,Mathematics,0,A mathematical model for fluid transport in peritoneal dialysis is constructed.,method
+1608.02028,Quantitative Finance,1,They employ three main contributions: Stochastic approximation replaces regression in the LSM algorithm; Explicit weak solutions to stochastic differential equations are developed and applied to Heston model simulation; and Importance sampling expands these explicit solutions.,method
+1509.01004,Statistics,6,"In addition, we propose reparametrization to accelerate the convergence of the derived algorithm.",method
+2311.12762,Physics,3,"To improve the extraction of overtones, we propose an iterative procedure consisting of fitting and subtraction of the longest-lived mode of the ringdown waveform in the time domain.",method
+1611.02219,Mathematics,2,We propose to address this issue by a least-squares projection with constrains involving a some a priori knowledge of the geometry of the manifold formed by all the possible physical states of the system.,method
+1303.0090,Quantitative Biology,2,"We investigate the ground-state geometry and electronic properties of the channel in vacuum, focusing on their dependence on the side chains of the amino acids.",method
+0810.5434,Quantitative Biology,3,We propose several different design methods and use them to construct several alphabets.,method
+1010.5568,Computer Science,1,The approach is based on a declarative programming model which takes the form of a lambda-calculus enriched with suitable mechanisms to express and enforce application-level security policies governing usages of resources available in the clouds.,method
+0810.2010,Statistics,0,"A popular model selection approach for generalized linear mixed-effects models is the Akaike information criterion, or AIC.",background
+astro-ph/0301400,Physics,0,"The potential of the Sloan Digital Sky Survey for wide-field variability studies is illustrated using multi-epoch observations for 3,000,000 point sources observed in 700 deg2 of sky, with time spans ranging from 3 hours to 3 years.",method
+cond-mat/0105349,Physics,0,The electronic structure of the newly discovered superconducting perovskite MgCNi MATH is calculated using the LMTO and KKR methods.,method
+1309.5489,Statistics,5,We demonstrate the performance of these two improvements using simulations.,method
+1301.5425,Quantitative Finance,4,"This suggests that their reported profits would have changed significantly if DVA on assets, as well as liabilities, was included - unless the DVA was hedged.",result
+0901.0990,Quantitative Biology,0,We have used the Monte Carlo based computer models to show that selection pressure could affect the distribution of recombination hotspots along the chromosome.,result
+2209.04660,Statistics,5,We show the potential of our add-on on the modeling of hourly rainfalls over the North-West region of France and discuss modeling strategies.,result
+q-bio/0702040,Quantitative Biology,0,"Time evolution of number of species (genera, families, and others), population of them, and size distribution of present ones and life times are studied in terms of a new model, where population of each genetic taxon increases by a (random) rate and decreases by (random) division (fragmentation).",method
+1201.6477,Mathematics,0,"In the article, some Huygens and Wilker type inequalities involving trigonometric and hyperbolic functions are refined and sharpened.",result
+1301.1817,Statistics,5,"To demonstrate the versatility of the approach, models are fitted to two rather different examples, a large rainforest data set with covariates and a point pattern with multiple marks.",method
+1408.1325,Quantitative Biology,1,"However, in the history of the almost three decades that encompass the first attempts to perform large scale analysis of proteins to the current high throughput proteomics that we can enjoy now, it is also interesting to underline and to recall how difficult the first decade was.",background
+1208.5178,Physics,10,"The interpretation of the CMD yields important information about the MW bulge, showing the fingerprint of its structure and content.",result
+2104.07469,Quantitative Finance,4,The objective is to compute opening price of next day stock using historical data.,method
+math/0012082,Mathematics,2,We relate them to ample families of invertible sheaves and simplicial toric varieties.,result
+2206.12610,Economics,7,"A difference-in-difference model suggests that the opening of the Expo Line is associated with 3,145 g less of household vehicle CO2 emissions per day as a treatment effect.",result
+cs/0207004,Computer Science,0,"We consider the problem of cutting a set of edges on a polyhedral manifold surface, possibly with boundary, to obtain a single topological disk, minimizing either the total number of cut edges or their total length.",method
+cond-mat/0509619,Physics,1,Magnetic films are grown irreversibly by adding spins at the boundaries of the growing interface.,method
+2205.12126,Economics,5,Simulation results show good performance of the proposed method.,result
+2310.12056,Quantitative Finance,2,"However, for a sequence of compound Poisson loss models indexed by exposure (e.g. number of contracts), we show that the chain ladder predictor and Mack's estimator of conditional mean squared error of prediction can be derived by considering large exposure asymptotics.",result
+2205.11884,Mathematics,5,"We present sufficient conditions for the case when the position {p,q,r} is a P-position if and only if the bitxor of p-1, q-1, r-1, where p, q and r are the length, height, and width of the chocolate bar, respectively.",result
+2309.00646,Quantitative Biology,0,"Evaluating artificial systems for signs of consciousness is increasingly becoming a pressing concern, and a rigorous psychometric measurement framework may be of crucial importance in evaluating large language models in this regard.",background
+1911.05781,Computer Science,4,It is proved that the number of examples MATH {\em per task} required to ensure good generalisation from a representation learner obeys MATH where MATH is the number of tasks being learnt and MATH and MATH are constants.,result
+q-bio/0406022,Quantitative Biology,4,"Furthermore, we quantitatively analyze the effect of fluid viscosity and capsid expansion on the forces experienced during packaging.",method
+0803.3678,Statistics,1,Are historical and religious questions addressable using statistical calculations?,background
+hep-th/0404018,Physics,10,An extensive review of MATH automorphic forms is included in an Appendix.,method
+2005.10314,Economics,4,"To prevent erroneous managerial or policy implications, coefficients of control variables should be clearly marked as not having a causal interpretation or omitted from regression tables altogether.",uncertain
+2201.00345,Economics,5,Our findings suggest that policy-makers should focus on firm behavior aimed at coordinating algorithm design in order to make collusive policies robust.,result
+2204.10445,Economics,1,"We show that, in general, the presence of non-responders biases the Marginal Treatment Effect (MTE) curve and many of its functionals.",result
+0909.1623,Computer Science,1,Input-output relation for such a filter bank are derived in terms of polyphase matrices and modulation matrices.,result
+astro-ph/9410089,Physics,0,This paper discusses the ability of Li to confirm the substellar nature of a brown dwarf candidate.,method
+2406.01107,Quantitative Biology,2,"However, these advanced statistical modelling approaches can be difficult to access, and processing large healthy cohorts is computationally demanding.",background
+2210.14794,Electrical Engineering and Systems Science,10,And it also supplies better results over the IMU for workouts counting(0.800 vs. 0.756 when wearing the sensors on the wrist).,result
+2406.08165,Physics,0,"The double pion photoproduction off nucleons near threshold is analyzed in a covariant baryon chiral perturbation theory up to next to leading order, where the MATH , MATH and MATH resonances are included as explicit degrees of freedom.",method
+cs/0207024,Computer Science,2,"We consider approaches to deciding if a subset S is a preferred extension which query a representations encoding all such extensions, so that the computational effort is invested once only (for the initial enumeration) rather than for each separate query.",method
+2103.08143,Quantitative Biology,4,"The present article introduces new mechanics of interconnection between neuron firing rate homeostasis and weight change through STDP growth bounded by abstract protein reserve, controlled by the intracellular optimization algorithm.",method
+math/9912210,Mathematics,0,"The volume conjecture, formulated recently by H. Murakami and J. Murakami, is proved for the case of torus knots.",result
+2309.09948,Mathematics,3,"All these, together with a new MATH -regularity result for degenerate/singular elliptic operators on Poincar\'e-Einstein manifolds, lead to uniform Hausdorff measure estimates for the singular sets.",result
+2212.14425,Computer Science,2,"FMU22] who gave a MATH -round algorithm for obtaining a MATH -approximate solution for unweighted maximum matching, it had been an open problem whether a MATH -approximate MWM can be obtained in MATH rounds in the CONGEST model.",background
+2109.08981,Quantitative Biology,3,"We investigate various scenarios with different levels of complexity, where the two ends of the cell move either independently or with partial or full synchronisation.",method
+1610.03718,Quantitative Finance,4,"The modified ISLA (MISLA) presented herein increases the range of application across the severity distributions most commonly used in these settings, and it is tested against extensive Monte Carlo simulation (one billion years' worth of losses) and the best competing method (the perturbative expansion (PE2) of Hernandez et al., 2014) using twelve heavy-tailed severity distributions, some of which are truncated.",result
+math/0412162,Mathematics,3,We study the structure of disconnected Julia sets and the associated invariant currents.,method
+2004.00113,Electrical Engineering and Systems Science,3,"In addition, edge-devices local parameters such as CPU clock frequency and RF transmit power are also optimized for energy-efficiency.",method
+1512.00290,Mathematics,0,"It was proved in 2007 by C.Bandt and H.Rao that if a system MATH of contraction similarities in MATH with a connected attractor MATH has the finite intersection property, then it satisfies OSC.",background
+1408.0332,Computer Science,1,Search Engine (SE) is the most vital component for communication network and also used for discover information for users or people.,background
+1311.1724,Physics,0,Flavour physics is a priceless window on physics beyond the Standard Model.,background
+1605.01976,Quantitative Finance,5,"We compute several basic network statistics and check, with the Louvain community detection algorithm, for emerging communities of banks.",method
+1702.08119,Mathematics,2,"Additionally, we follow Blumberg and Hill by constructing suitable variants associated to each of the indexing systems featured in their work.",method
+1208.5520,Quantitative Finance,8,"Our numerical results show that the first-order term typically exhibits rather poor performance and that the second-order term can significantly improve the approximation's accuracy, particularly in the absence of a Brownian component.",result
+0712.0096,Statistics,0,This volume is a collection of six papers on the use of auxiliary information and 'a priori' values in construction of improved estimators.,background
+1112.3332,Physics,1,"For a given model, the form of the solution in these variables is the same for all spherically symmetric black holes, regardless of supersymmetry or extremality.",result
+2303.02533,Mathematics,6,"This allows us to compute the normalizer of MATH in MATH , which turns out to be ""trivial"" in the diverse case, implying that the inclusion is also singular.",result
+2310.16819,Economics,8,"Finally, we confirm the soundness of the proposed method by simulation studies.",result
+1606.03590,Quantitative Finance,5,"Furthermore, we find that heuristic-driven investors and informed traders are disjoint sets.",result
+1109.0497,Physics,0,Additive symmetric L\'evy noise can induce directed transport of overdamped particles in a static asymmetric potential.,background
+cs/0302030,Computer Science,4,Our algorithms allow the input to specify a set of forced edges which must be part of any generated cycle.,method
+0708.1085,Statistics,1,"More recently, in one of his final papers, Vardi proposed notions of metrics on networks to define and measure distances between a network's links, its paths, and also between different networks (Vardi, 2004).",background
+2104.14319,Quantitative Finance,4,"We aim to decimate the number of portfolio evaluations, particularly for large portfolios involving multiple, correlated risk factors.",method
+1905.13142,Mathematics,3,"Our convergence estimates are sharper and \emph{uniform} in the number of iterations, in contrast to those in previous studies.",result
+2106.08901,Economics,3,"Here, the architecture's performance and characteristics are evaluated in comparison with the dynamic factor model (DFM), currently a popular choice in the field of economic nowcasting.",method
+1503.01915,Quantitative Biology,7,"Using a stochastic Cellular Automaton with continuous state space, we show that extrinsic noise results in the emergence of steady-state furrow patterns of cells in a ""frustrated/transient"" phenotypic state.",result
+math/0612291,Mathematics,1,We also describe a method for computing the Yang-Baxter cocycle invariants of an oriented knot or link represented as a signed Gauss code.,method
+cs/0703130,Computer Science,1,"However, knowledge fusion or revision, is a common operation performed when users merge several different data sets in a unique decision making process, without much support.",background
+2105.04337,Mathematics,2,"In this work we revisit this fact from the viewpoint of the theory of Sturm sequences and Sylvester matrices developed by J.~Barge and J.~Lannes in teir book Suites de Sturm, indice de Maslov et p\'eriodicit\'e de Bott, volume 267 of Progress in Mathematics.",method
+1904.10528,Quantitative Biology,1,Henry's contention is that the very structure of quantum mechanics implies a central and irreducible role for mind: an experiential aspect of nature distinct from that of the physical matter and energy described by the dynamical equations of physics.,background
+1801.09740,Economics,1,"To address this problem, we propose a novel approach that combines a probabilistic physical damage catastrophe model with a new generation of macroeconomic agent-based models (ABMs).",method
+1208.1981,Statistics,3,Several desirable properties are established for the Phi-depth and a generalized version of it.,result
+1103.3891,Mathematics,2,The results are applied to systems of generalized Hopf singularity with multiple parameters.,method
+1405.6722,Physics,1,"It includes soft radiation from the primary hard partons, secondary multiple parton interactions (MPI), and factorization-violating effects.",method
+0902.1733,Statistics,3,"This work provides new risk bounds for the ridge estimator and the ordinary least squares estimator, and their variants.",result
+0903.2266,Physics,1,"To NLO for the perturbative and power corrections, the hybrid mass is M_H=1.81(6) GeV and M_H < 2.2(2) GeV from the positivity of the spectral function.",result
+2303.11599,Electrical Engineering and Systems Science,2,This has inspired a distributed coding architecture aiming at reducing the encoding complexity.,background
+1502.05321,Computer Science,3,Bluetooth nodes in cars are among the best candidates for the role of the bearing nodes.,uncertain
+1011.4916,Statistics,6,"Our simulation study shows that the sandwich smoother is orders of magnitude faster to compute than other bivariate spline smoothers, even when the latter are computed using a fast GLAM (Generalized Linear Array Model) algorithm, and comparable to them in terms of mean squared integrated errors.",result
+1110.3933,Quantitative Biology,0,"The experimental part of this study has shown that hunger motivation may be evoked by a long-term (10=180 s) continuous electrical stimulation of the ""hunger center"" at a current of 133.6{\pm}8.1 mkA. Positive emotions were caused by electrostimulation at the same current intensity but short-term duration (0.3-0.5 s).",result
+nucl-ex/0304005,Physics,0,The photoproduction of eta-mesons from 2H and 4He has been studied for energies close to the production thresholds.,method
+1109.5488,Quantitative Biology,5,"It can handle large experiments that include protein or peptide fractionation (as SDS-PAGE, 2D-LC).",result
+cs/0212044,Computer Science,2,"Using various computational tools, we get solutions within considerably less than 1% of the optimum.",result
+1406.7210,Electrical Engineering and Systems Science,4,We show that global asymptotic stability of such systems is independent of the magnitude and variation of the time delays.,result
+1910.01381,Electrical Engineering and Systems Science,1,"Among these, Terahertz (THz) band communication seems to be a promising direction due to availability of large bandwidth in the electromagnetic spectrum in this frequency range, and the ability to exploit its directional nature by directive antennas with small form factors.",background
+2101.09756,Statistics,7,"For practical applications without priori knowledge about the tree structure for measures, we propose tree-sliced variants of the regularized EPT, computed by averaging the regularized EPT between these measures using random tree metrics, built adaptively from support data points.",method
+1510.09073,Quantitative Biology,1,"These remarkable strategies, however, are known to exist only in games in which players choose between two alternative actions such as ""cooperate"" and ""defect.""",background
+2005.13639,Mathematics,11,We prove the global convergence to a stationary point under standard assumptions.,result
+astro-ph/9404073,Physics,8,"That is better reflected in the sonic Mach number, which is greater.",uncertain
+cmp-lg/9808006,Computer Science,6,"The restrictive effects of different line lengths, the relationship between metrical restriction and poetic effect, and the general character of metrical rules are also discussed.",method
+math/0503628,Mathematics,3,This allows us to obtain a semilocal analog of the Conn linearization theorem and to clarify examples of nonlinearizable Poisson structures due to \cite{DW}.,result
+math/9504208,Mathematics,0,We give an arithmetic criterion which is sufficient to imply the discreteness of various two-generator subgroups of MATH .,result
+1312.5403,Quantitative Biology,9,The most profound evidence of that opinion was expressed by Haldane that this dramatic increase in brain size was the most rapid evolutionary change known to him.,background
