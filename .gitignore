@@ -10,3 +10,6 @@ __pycache__/
 
 # notebook checkpoints
 .ipynb_checkpoints/
+
+# exam file
+DSK822 2026 Exam_sentiment.pdf
