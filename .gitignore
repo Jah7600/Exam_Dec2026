@@ -13,3 +13,9 @@ __pycache__/
 
 # exam file
 DSK822 2026 Exam_sentiment.pdf
+
+# Intermediate training checkpoints
+checkpoints/
+
+# Large raw dataset
+data/arxiv_abstracts.parquet
